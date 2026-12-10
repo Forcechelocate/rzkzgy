@@ -1,0 +1,325 @@
+{
+  "schema_version": 2,
+  "title": "TopoMarket v1.3 - corrected structure, recorded late alert and experimental evidence",
+  "release": "v1.3.0",
+  "repository_url": "https://github.com/SergeyGer/TopoMarket",
+  "end_card_url": "github.com/SergeyGer/TopoMarket",
+  "target_seconds": 60,
+  "tolerance_seconds": 0.1,
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video_codec": "H.264 High",
+    "pix_fmt": "yuv420p",
+    "audio_codec": "AAC LC",
+    "audio_rate": 48000,
+    "audio_channels": 2,
+    "integrated_loudness_lufs": -16.0,
+    "true_peak_db": -1.5
+  },
+  "fixture": {
+    "id": "showcase-synthetic",
+    "synthetic": true,
+    "seed": 4242,
+    "rows": 5673,
+    "range": "2005-01-03..2026-09-30"
+  },
+  "timing": {
+    "opening_s": 6.0,
+    "app_s": 49.0,
+    "end_s": 5.0
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "duration_s": 6.0,
+      "picture": "Social preview opening card with product claim and exact repository URL",
+      "narration": "TopoMarket maps market structure and tests whether topology can warn of sharp declines.",
+      "interactions": []
+    },
+    {
+      "id": "comparison",
+      "start_s": 6.0,
+      "end_s": 19.0,
+      "duration_s": 13.0,
+      "picture": "Corrected chronological guided comparison: Window A 2008-08-29 29/66 first, Window B 2008-10-10 66/66 second, +37 added, 0 removed, Retrospective synthetic example label, r >= 0.80 cutoff",
+      "narration": "Window A, 29 August 2008: 29 of 66 qualifying pairs.",
+      "interactions": [
+        {
+          "t": 2.314,
+          "x": 102,
+          "y": 1016,
+          "label": "button:Guided: next step"
+        },
+        {
+          "t": 2.769,
+          "label": "wait:Guided step 1/5"
+        },
+        {
+          "t": 3.199,
+          "label": "wait:Window A \u00b7 2008-08-29"
+        },
+        {
+          "t": 3.463,
+          "label": "wait:Window B \u00b7 2008-10-10"
+        },
+        {
+          "t": 3.724,
+          "label": "wait:+37 (+56.1 pp)"
+        },
+        {
+          "t": 5.432,
+          "label": "collapse_sidebar"
+        },
+        {
+          "t": 6.44,
+          "label": "scroll_top"
+        }
+      ]
+    },
+    {
+      "id": "mapper",
+      "start_s": 19.0,
+      "end_s": 27.0,
+      "duration_s": 8.0,
+      "picture": "Finance selected in the interactive network (11 qualifying pairings), then Mapper groups with Finance in node-01 (7 members) and the node-01--node-02 edge highlighted: Consumer durables shared with the six-member group",
+      "narration": "Finance has eleven qualifying pairings.",
+      "interactions": [
+        {
+          "t": 2.878,
+          "label": "open:Inspectors and advanced controls"
+        },
+        {
+          "t": 4.703,
+          "click": true,
+          "label": "select:Industry member=money"
+        },
+        {
+          "t": 4.716,
+          "label": "wait:Selected portfolio: Finance \u00b7 11 qualifying pair(s)"
+        },
+        {
+          "t": 5.907,
+          "label": "close:Inspectors and advanced controls"
+        },
+        {
+          "t": 6.315,
+          "label": "scroll_sidebar_top"
+        },
+        {
+          "t": 7.332,
+          "label": "scroll_top"
+        },
+        {
+          "t": 1.951,
+          "label": "open:Inspectors and advanced controls"
+        },
+        {
+          "t": 4.849,
+          "click": true,
+          "label": "select:Industry member=money"
+        },
+        {
+          "t": 4.867,
+          "label": "wait:Selected portfolio: Finance \u00b7 11 qualifying pair(s)"
+        },
+        {
+          "t": 6.054,
+          "label": "close:Inspectors and advanced controls"
+        },
+        {
+          "t": 6.459,
+          "label": "scroll_sidebar_top"
+        },
+        {
+          "t": 7.465,
+          "label": "scroll_top"
+        },
+        {
+          "t": 9.032,
+          "label": "radio:Mapper groups"
+        },
+        {
+          "t": 11.659,
+          "label": "wait:Selected Mapper group node-01"
+        },
+        {
+          "t": 14.168,
+          "label": "edge:node-01 -- node-02: Consumer durables, Energy, Chemicals, Wholesale & retail"
+        },
+        {
+          "t": 14.859,
+          "label": "wait:Highlighted edge node-01--node-02"
+        }
+      ]
+    },
+    {
+      "id": "topology",
+      "start_s": 27.0,
+      "end_s": 39.0,
+      "duration_s": 12.0,
+      "picture": "2025-03-10 recorded alert: percentile 100 against frozen threshold 100; both the 56-point Takens embedding and the H1 persistence diagram with the highlighted interval held on screen; no industry PCA scroll during the explanation",
+      "narration": "10 March 2025: a recorded alert at percentile 100, versus a frozen threshold of 100.",
+      "interactions": [
+        {
+          "t": 2.153,
+          "x": 144,
+          "y": 762,
+          "label": "button:Guided alert example"
+        },
+        {
+          "t": 2.71,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 4.246,
+          "x": 87,
+          "y": 588,
+          "label": "button:Next session"
+        },
+        {
+          "t": 5.0,
+          "label": "wait:Selected session: 2025-03-11"
+        },
+        {
+          "t": 5.732,
+          "x": 100,
+          "y": 541,
+          "label": "button:Previous session"
+        },
+        {
+          "t": 6.279,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 7.215,
+          "x": 144,
+          "y": 762,
+          "label": "button:Guided alert example"
+        },
+        {
+          "t": 7.624,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 13.712,
+          "label": "scroll:Score explanation"
+        }
+      ]
+    },
+    {
+      "id": "replay",
+      "start_s": 39.0,
+      "end_s": 49.0,
+      "duration_s": 10.0,
+      "picture": "Blind Replay with no outcome, then explicit reveal: origin 305.998293, 10% boundary 275.3984637, lowest 299.830407, first breach none, maximum decline 2.02%; recorded late alert with zero early-warning credit",
+      "narration": "Blind replay.",
+      "interactions": [
+        {
+          "t": 1.099,
+          "x": 144,
+          "y": 762,
+          "label": "button:Guided alert example"
+        },
+        {
+          "t": 1.668,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 3.312,
+          "click": true,
+          "label": "select:Screen=Replay"
+        },
+        {
+          "t": 3.319,
+          "label": "wait:Alert state: Alert recorded"
+        },
+        {
+          "t": 4.577,
+          "label": "scroll_top"
+        },
+        {
+          "t": 5.483,
+          "label": "viewport:Alert state: Alert recorded"
+        },
+        {
+          "t": 1.144,
+          "x": 144,
+          "y": 762,
+          "label": "button:Guided alert example"
+        },
+        {
+          "t": 1.57,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 5.023,
+          "click": true,
+          "label": "select:Screen=Replay"
+        },
+        {
+          "t": 5.033,
+          "label": "wait:Alert state: Alert recorded"
+        },
+        {
+          "t": 6.296,
+          "label": "scroll_top"
+        },
+        {
+          "t": 7.204,
+          "label": "viewport:Alert state: Alert recorded"
+        },
+        {
+          "t": 8.029,
+          "x": 115,
+          "y": 857,
+          "label": "button:Reveal next 20 sessions"
+        },
+        {
+          "t": 10.311,
+          "label": "wait:Observed: the index stayed above"
+        },
+        {
+          "t": 13.385,
+          "label": "scroll_contains:Observed: the index stayed above"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "start_s": 49.0,
+      "end_s": 55.0,
+      "duration_s": 6.0,
+      "picture": "Two large figures headed 'Synthetic holdout \u00b7 3 episodes': TDA 0/3 (AP 0.0154) and VIX 1/3 (AP 0.1187), 3 episodes, 3,306 eligible sessions",
+      "narration": "Three episodes: TDA 0 of 3; VIX 1 of 3. Average precision is low.",
+      "interactions": []
+    },
+    {
+      "id": "end",
+      "start_s": 55.0,
+      "end_s": 60.0,
+      "duration_s": 5.0,
+      "picture": "Static end card holding github.com/SergeyGer/TopoMarket for five seconds",
+      "narration": "Explore the code and the live demo on GitHub.",
+      "interactions": []
+    }
+  ],
+  "final_filename": "TopoMarket_demo_60s.mp4",
+  "captions_filename": "TopoMarket_demo_60s.srt",
+  "captioned_playback_filename": "TopoMarket_demo_60s_captioned.mp4",
+  "recorded_from": "Public deployment",
+  "provenance": {
+    "public_url": "https://topomarket-juhbvrgk2k67pnr6qbpfmc.streamlit.app/",
+    "recorded_at_utc": "2026-11-26T14:31:34Z",
+    "visible_release": "1.2.0",
+    "fixture_id": "showcase-synthetic",
+    "capture_environment": "hosted_public",
+    "recorded_from": "Public deployment",
+    "code_revision": "see docs/video/build_report.json (full revision and digests)",
+    "builder": "tools/video/build_demo_video.py (digest in build_report.json)",
+    "deviation": "None; hosted capture from the public deployment."
+  }
+}

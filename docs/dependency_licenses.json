@@ -1,0 +1,1357 @@
+{
+  "counts": {
+    "fail": 0,
+    "pass": 79,
+    "review": 1,
+    "total": 80
+  },
+  "generated_by": "scripts/refresh_dependency_licenses.py",
+  "generated_from": [
+    "pyproject.toml",
+    "requirements.lock",
+    "requirements.txt"
+  ],
+  "packages": {
+    "altair": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license": "OSI Approved :: BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "altair",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "6.3.0"
+    },
+    "anyio": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "anyio",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "4.16.0"
+    },
+    "attrs": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "attrs",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "26.1.0"
+    },
+    "build": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "pyproject",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "build",
+      "pyproject_requirement": "dev: build>=1.0",
+      "risk": "PASS",
+      "version": "1.6.1"
+    },
+    "certifi": {
+      "classification": "weak-copyleft",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "license": "OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "certifi",
+      "pyproject_requirement": null,
+      "risk": "REVIEW",
+      "version": "2026.11.20"
+    },
+    "cffi": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT-0"
+      ],
+      "license": "MIT-0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "cffi",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.1.1"
+    },
+    "charset-normalizer": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "charset-normalizer",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.5.3"
+    },
+    "click": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "click",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "8.5.1"
+    },
+    "cloudpickle": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "cloudpickle",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.1.3"
+    },
+    "contourpy": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "contourpy",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.4.0"
+    },
+    "cryptography": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "Apache-2.0 OR BSD-3-Clause"
+      ],
+      "license": "Apache-2.0 OR BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "cryptography",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "50.0.2"
+    },
+    "cycler": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license": "OSI Approved :: BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "cycler",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.12.1"
+    },
+    "cython": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "Apache-2.0"
+      ],
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "cython",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.3.2"
+    },
+    "deprecated": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "deprecated",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.0.1"
+    },
+    "docutils": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: BSD License",
+        "License :: Public Domain"
+      ],
+      "license": "OSI Approved :: BSD License; OSI Approved :: GNU General Public License (GPL); Public Domain",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License",
+        "License :: OSI Approved :: GNU General Public License (GPL)",
+        "License :: Public Domain"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "docutils",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.23"
+    },
+    "fonttools": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "fonttools",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "4.68.0"
+    },
+    "h11": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "h11",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.16.0"
+    },
+    "httpcore": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "httpcore",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.0.9"
+    },
+    "httpx": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "pyproject",
+      "evidence": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license": "OSI Approved :: BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "httpx",
+      "pyproject_requirement": "httpx>=0.27,<1",
+      "risk": "PASS",
+      "version": "0.28.1"
+    },
+    "id": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license": "OSI Approved :: Apache Software License",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "id",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.6.1"
+    },
+    "idna": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "idna",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.20"
+    },
+    "iniconfig": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "iniconfig",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.3.1"
+    },
+    "itsdangerous": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license": "OSI Approved :: BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "itsdangerous",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.2.0"
+    },
+    "jaraco.classes": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "jaraco.classes",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.4.0"
+    },
+    "jaraco.context": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "jaraco.context",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "6.1.2"
+    },
+    "jaraco.functools": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "jaraco.functools",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "4.6.0"
+    },
+    "jeepney": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "jeepney",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.9.0"
+    },
+    "jinja2": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license": "OSI Approved :: BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "jinja2",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.1.6"
+    },
+    "joblib": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "joblib",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.6.0"
+    },
+    "jsonschema": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "jsonschema",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "4.26.0"
+    },
+    "jsonschema-specifications": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "jsonschema-specifications",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2025.9.1"
+    },
+    "keyring": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "keyring",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "25.7.0"
+    },
+    "kiwisolver": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license": "OSI Approved :: BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "kiwisolver",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.5.1"
+    },
+    "markdown-it-py": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "markdown-it-py",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "4.3.0"
+    },
+    "markupsafe": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "markupsafe",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.0.4"
+    },
+    "matplotlib": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "pyproject",
+      "evidence": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "license": "OSI Approved :: Python Software Foundation License",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "matplotlib",
+      "pyproject_requirement": "ui: matplotlib>=3.8,<4",
+      "risk": "PASS",
+      "version": "3.11.2"
+    },
+    "mdurl": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "mdurl",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.1.2"
+    },
+    "more-itertools": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "more-itertools",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "11.2.1"
+    },
+    "narwhals": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "narwhals",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.29.0"
+    },
+    "nh3": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "nh3",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.3.8"
+    },
+    "numpy": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "pyproject",
+      "evidence": [
+        "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+      ],
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "numpy",
+      "pyproject_requirement": "numpy>=1.24",
+      "risk": "PASS",
+      "version": "2.5.5"
+    },
+    "packaging": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "Apache-2.0 OR BSD-2-Clause"
+      ],
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "packaging",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "26.4"
+    },
+    "pandas": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pandas",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.1.1"
+    },
+    "persim": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "persim",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.4.1"
+    },
+    "pillow": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT-CMU"
+      ],
+      "license": "MIT-CMU",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pillow",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "13.0.0"
+    },
+    "plotly": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "pyproject",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "plotly",
+      "pyproject_requirement": "ui: plotly>=6.5,<7",
+      "risk": "PASS",
+      "version": "6.5.0"
+    },
+    "pluggy": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pluggy",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.7.0"
+    },
+    "protobuf": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "3-Clause BSD License"
+      ],
+      "license": "3-Clause BSD License",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "protobuf",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "7.36.2"
+    },
+    "pyarrow": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "Apache-2.0"
+      ],
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pyarrow",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "26.0.1"
+    },
+    "pycparser": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pycparser",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.12"
+    },
+    "pydeck": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "Apache License 2.0"
+      ],
+      "license": "Apache License 2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pydeck",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.9.3"
+    },
+    "pygments": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "BSD-2-Clause"
+      ],
+      "license": "BSD-2-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pygments",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.21.0"
+    },
+    "pyparsing": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pyparsing",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.3.3"
+    },
+    "pyproject-hooks": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pyproject-hooks",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.3.3"
+    },
+    "pytest": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "pyproject",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "pytest",
+      "pyproject_requirement": "dev: pytest>=8.0",
+      "risk": "PASS",
+      "version": "9.2.0"
+    },
+    "python-dateutil": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "python-dateutil",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "4.0.0"
+    },
+    "python-multipart": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "Apache-2.0"
+      ],
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "python-multipart",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.0.34"
+    },
+    "readme-renderer": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "Apache-2.0"
+      ],
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "readme-renderer",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "46.0"
+    },
+    "referencing": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "referencing",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.37.0"
+    },
+    "requests": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license": "OSI Approved :: Apache Software License",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "requests",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.34.2"
+    },
+    "requests-toolbelt": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license": "OSI Approved :: Apache Software License",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "requests-toolbelt",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.0.0"
+    },
+    "rfc3986": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license": "OSI Approved :: Apache Software License",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "rfc3986",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.0.0"
+    },
+    "rich": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "rich",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "15.0.0"
+    },
+    "ripser": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "pyproject",
+      "evidence": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license": "OSI Approved :: MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "ripser",
+      "pyproject_requirement": "ripser>=0.6,<0.7",
+      "risk": "PASS",
+      "version": "0.6.15"
+    },
+    "rpds-py": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "rpds-py",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2026.9.1"
+    },
+    "ruff": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "pyproject",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "ruff",
+      "pyproject_requirement": "dev: ruff>=0.6",
+      "risk": "PASS",
+      "version": "0.17.6"
+    },
+    "scikit-learn": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "scikit-learn",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.9.1"
+    },
+    "scipy": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license": "OSI Approved :: BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "scipy",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.18.1"
+    },
+    "secretstorage": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "lock",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "secretstorage",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.5.0"
+    },
+    "starlette": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "starlette",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "1.10.0"
+    },
+    "streamlit": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "pyproject",
+      "evidence": [
+        "Apache-2.0"
+      ],
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "streamlit",
+      "pyproject_requirement": "ui: streamlit>=1.30,<2",
+      "risk": "PASS",
+      "version": "1.67.0"
+    },
+    "threadpoolctl": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "threadpoolctl",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "3.8.0"
+    },
+    "twine": {
+      "classification": "permissive",
+      "cloud": false,
+      "declared": "pyproject",
+      "evidence": [
+        "Apache-2.0"
+      ],
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "twine",
+      "pyproject_requirement": "dev: twine>=5.0",
+      "risk": "PASS",
+      "version": "7.0.0"
+    },
+    "typing-extensions": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "PSF-2.0"
+      ],
+      "license": "PSF-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "typing-extensions",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "4.16.0"
+    },
+    "tzdata": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "Apache-2.0"
+      ],
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "tzdata",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2026.6"
+    },
+    "urllib3": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "MIT"
+      ],
+      "license": "MIT",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "urllib3",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.8.0"
+    },
+    "uvicorn": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "uvicorn",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "0.54.0"
+    },
+    "watchdog": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "Apache-2.0"
+      ],
+      "license": "Apache-2.0",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "watchdog",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "7.1.1"
+    },
+    "websockets": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-3-Clause"
+      ],
+      "license": "BSD-3-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "websockets",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "17.4"
+    },
+    "wrapt": {
+      "classification": "permissive",
+      "cloud": true,
+      "declared": "cloud",
+      "evidence": [
+        "BSD-2-Clause"
+      ],
+      "license": "BSD-2-Clause",
+      "license_classifiers": [],
+      "locked": true,
+      "metadata_source": "pypi",
+      "name": "wrapt",
+      "pyproject_requirement": null,
+      "risk": "PASS",
+      "version": "2.5.2"
+    }
+  },
+  "policy": {
+    "allow": [
+      "permissive",
+      "weak-copyleft with review"
+    ],
+    "fail": [
+      "strong-copyleft (GPL/AGPL)"
+    ],
+    "project_license": "MIT"
+  },
+  "problems": [],
+  "schema_version": 1
+}

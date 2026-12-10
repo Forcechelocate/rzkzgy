@@ -1,0 +1,682 @@
+{
+  "schema_version": 3,
+  "release": "v1.3.0",
+  "recorded_release_identity": "v1.3.0 release; public app visible 1.2.0 at capture (deployed 0baf9c2); local release candidate 03fd380 sets the package version to 1.3.0.",
+  "master": {
+    "file": "TopoMarket_demo_60s.mp4",
+    "sha256": "803d51d61911497a99f2e83b653da0afee244c958d8cb31ea27d3ce4437c322a",
+    "size_bytes": 3950723
+  },
+  "captions": {
+    "file": "TopoMarket_demo_60s.srt",
+    "sha256": "1f6322b46455e2622a9332521ec77e6057803adfe6cf7f15c9638f06853268f4",
+    "size_bytes": 1270,
+    "cues": 13,
+    "review": "13 cues; TopoMarket, Mapper and S&P 500 spellings verified; Window A precedes Window B; +37/0, percentile 100 vs threshold 100, 2.02%/10%, late-alert credit and the TDA/VIX counts agree with the narration. Four audit checkpoints resolve at 00:16, 00:30, 00:46 and 00:52. Final cue ends at 00:58.600, clear of the end-card URL."
+  },
+  "captioned_playback": {
+    "file": "TopoMarket_demo_60s_captioned.mp4",
+    "sha256": "a3b150ae8048c9e3dc79deccde2f1f10b616fda8cb0f24ad89b10741f248a14c",
+    "size_bytes": 4108645,
+    "note": "Reviewed SRT burned in at 9 pt with MarginV=8; captions sit below the evidence footer and clear of the end-card URL."
+  },
+  "narration_master": {
+    "file": "narration.wav",
+    "sha256": "6c93ec29300b86d96b7016088087068b48c76ca9cd0bf06f472c43b904d8f269",
+    "size_bytes": 11520078
+  },
+  "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "frame_rate": "30/1",
+    "bit_rate": 348455
+  },
+  "audio": {
+    "codec": "aac",
+    "profile": "LC",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bit_rate": 169217
+  },
+  "duration_seconds": 60.0,
+  "loudness": {
+    "measured_integrated_lufs": -16.17,
+    "measured_true_peak_dbtp": -4.4,
+    "measured_lra": 2.9,
+    "target": {
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -1.5
+    },
+    "method": "two-pass loudnorm, linear=true"
+  },
+  "timing": {
+    "opening_s": 6.0,
+    "app_s": 49.0,
+    "end_s": 5.0
+  },
+  "provenance": {
+    "release": "v1.3.0",
+    "recorded_release_identity": "v1.3.0 remediation candidate; public app visible release 1.2.0 at capture (deployed code 0baf9c2); local candidate 03fd380 bumps the package to 1.3.0",
+    "source": "public_deployment",
+    "public_url": "https://topomarket-juhbvrgk2k67pnr6qbpfmc.streamlit.app/",
+    "public_direct_url": "https://topomarket-juhbvrgk2k67pnr6qbpfmc.streamlit.app/~/+/",
+    "recorded_at_utc": "2026-11-26T14:31:34Z",
+    "visible_release": "1.2.0",
+    "fixture_id": "showcase-synthetic",
+    "code_revision": "0baf9c2fc089a40424ee2499d05b95b1128404dc",
+    "code_revision_note": "Hosted capture from the public deployment at origin/main 0baf9c2fc089a40424ee2499d05b95b1128404dc (visible release 1.2.0). Local HEAD 03fd38088b053506956fc0923a2997fe3891cd90 is the v1.3.0 release candidate (package version bump) and was not the deployed app at capture.",
+    "worktree_patch_sha256": "",
+    "capture_environment": "hosted_public",
+    "recorded_from": "Public deployment",
+    "deviation": "None; hosted capture from the public deployment succeeded. The 13:49Z probes found the previous deployment broken; the owner refresh resolved it before the 14:31:34Z capture.",
+    "public_probe": {
+      "public_url": "https://topomarket-juhbvrgk2k67pnr6qbpfmc.streamlit.app/~/+/",
+      "attempts": [
+        {
+          "attempt": 1,
+          "url": "https://topomarket-juhbvrgk2k67pnr6qbpfmc.streamlit.app/~/+/",
+          "started_utc": "2026-11-26T13:49:02Z",
+          "body_excerpt": "Skip to main content\nkeyboard_double_arrow_left\nTopoMarket\n\nProfile: demo \u00b7 release 1.2.0\n\nSnapshot: showcase-synthetic\n\nSynthetic demo\n\nScreen\n\nMode\n\nlatest\n\nreplay\n\nSelected session\n\n2020-02-24\n\n2005-01-03\n\n2026-09-30\n\nJump to an alert\n\n\u25c0 Previous session\n\nNext session \u25b6\n\nDemo presets\n\nQuiet period \u00b7 2020-08-18\n\nStress transition \u00b7 2020-02-24\n\nGuided alert example \u00b7 2025-03-10\n\nReview example \u00b7 2025-03-06\n\nNetwork view\n\nCorrelation map\n\nMapper groups\n\nGuided tour\n\nGuided: back\n\nGuided: next step \u25b6\n\nGuided tour not started. Next step opens the synthetic market shift (29/66 \u2192 66/66); Back/Next move through Quiet, Stress, Explain and Replay.\n\nBlind replay: both windows and all annotations stay capped at the selected session. Reveal the outcome to enable the retrospective two-window comparison.\n\nkeyboard_arrow_right\n\nInspectors and advanced controls\n\nSelected session: 2020-02-24\n\nAttributeError: This app has encountered an error. The original error message is redacted to prevent data leaks. Full error details have been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).\nTraceback:\nFile \"/mount/src/topomarket/app.py\", line 2177, i",
+          "version": "1.2.0",
+          "fixture": "showcase-synthetic",
+          "has_app_heading": false,
+          "has_error": true,
+          "has_window_a_aug": false,
+          "finished_utc": "2026-11-26T13:49:06Z",
+          "screenshot": "public_attempt1.png",
+          "error_excerpt": "AttributeError: This app has encountered an error. The original error message is redacted to prevent data leaks. Full error details have been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).\nTraceback:\n",
+          "window_a_aug_visible": false
+        },
+        {
+          "attempt": 2,
+          "url": "https://topomarket-juhbvrgk2k67pnr6qbpfmc.streamlit.app/~/+/",
+          "started_utc": "2026-11-26T13:49:07Z",
+          "body_excerpt": "Skip to main content\nkeyboard_double_arrow_left\nTopoMarket\n\nProfile: demo \u00b7 release 1.2.0\n\nSnapshot: showcase-synthetic\n\nSynthetic demo\n\nScreen\n\nMode\n\nlatest\n\nreplay\n\nSelected session\n\n2020-02-24\n\n2005-01-03\n\n2026-09-30\n\nJump to an alert\n\n\u25c0 Previous session\n\nNext session \u25b6\n\nDemo presets\n\nQuiet period \u00b7 2020-08-18\n\nStress transition \u00b7 2020-02-24\n\nGuided alert example \u00b7 2025-03-10\n\nReview example \u00b7 2025-03-06\n\nNetwork view\n\nCorrelation map\n\nMapper groups\n\nGuided tour\n\nGuided: back\n\nGuided: next step \u25b6\n\nGuided tour not started. Next step opens the synthetic market shift (29/66 \u2192 66/66); Back/Next move through Quiet, Stress, Explain and Replay.\n\nBlind replay: both windows and all annotations stay capped at the selected session. Reveal the outcome to enable the retrospective two-window comparison.\n\nkeyboard_arrow_right\n\nInspectors and advanced controls\n\nSelected session: 2020-02-24\n\nAttributeError: This app has encountered an error. The original error message is redacted to prevent data leaks. Full error details have been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).\nTraceback:\nFile \"/mount/src/topomarket/app.py\", line 2177, i",
+          "version": "1.2.0",
+          "fixture": "showcase-synthetic",
+          "has_app_heading": false,
+          "has_error": true,
+          "has_window_a_aug": false,
+          "finished_utc": "2026-11-26T13:49:11Z",
+          "screenshot": "public_attempt2.png",
+          "error_excerpt": "AttributeError: This app has encountered an error. The original error message is redacted to prevent data leaks. Full error details have been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).\nTraceback:\n",
+          "window_a_aug_visible": false
+        },
+        {
+          "attempt": 3,
+          "url": "https://topomarket-juhbvrgk2k67pnr6qbpfmc.streamlit.app/~/+/",
+          "started_utc": "2026-11-26T13:49:11Z",
+          "body_excerpt": "Skip to main content\nkeyboard_double_arrow_left\nTopoMarket\n\nProfile: demo \u00b7 release 1.2.0\n\nSnapshot: showcase-synthetic\n\nSynthetic demo\n\nScreen\n\nMode\n\nlatest\n\nreplay\n\nSelected session\n\n2020-02-24\n\n2005-01-03\n\n2026-09-30\n\nJump to an alert\n\n\u25c0 Previous session\n\nNext session \u25b6\n\nDemo presets\n\nQuiet period \u00b7 2020-08-18\n\nStress transition \u00b7 2020-02-24\n\nGuided alert example \u00b7 2025-03-10\n\nReview example \u00b7 2025-03-06\n\nNetwork view\n\nCorrelation map\n\nMapper groups\n\nGuided tour\n\nGuided: back\n\nGuided: next step \u25b6\n\nGuided tour not started. Next step opens the synthetic market shift (29/66 \u2192 66/66); Back/Next move through Quiet, Stress, Explain and Replay.\n\nBlind replay: both windows and all annotations stay capped at the selected session. Reveal the outcome to enable the retrospective two-window comparison.\n\nkeyboard_arrow_right\n\nInspectors and advanced controls\n\nSelected session: 2020-02-24\n\nAttributeError: This app has encountered an error. The original error message is redacted to prevent data leaks. Full error details have been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).\nTraceback:\nFile \"/mount/src/topomarket/app.py\", line 2177, i",
+          "version": "1.2.0",
+          "fixture": "showcase-synthetic",
+          "has_app_heading": false,
+          "has_error": true,
+          "has_window_a_aug": false,
+          "finished_utc": "2026-11-26T13:49:16Z",
+          "screenshot": "public_attempt3.png",
+          "error_excerpt": "AttributeError: This app has encountered an error. The original error message is redacted to prevent data leaks. Full error details have been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).\nTraceback:\n",
+          "window_a_aug_visible": false
+        }
+      ],
+      "summary": {
+        "attempts": 3,
+        "all_failed": true,
+        "resolved": true,
+        "visible_release": "1.2.0",
+        "fixture": "showcase-synthetic",
+        "failure": "AttributeError instead of the dashboard (pre-refresh)",
+        "app_heading_visible": false,
+        "window_a_aug_visible": false
+      },
+      "resolved": true,
+      "resolution": "After the owner deploy (origin/main 0baf9c2), fresh signed-out sessions at 14:30Z rendered the dashboard; the hosted film capture started at 14:31:34Z."
+    },
+    "code_revision_deployed": "0baf9c2fc089a40424ee2499d05b95b1128404dc",
+    "code_revision_local_head": "03fd38088b053506956fc0923a2997fe3891cd90",
+    "public_probe_summary": {
+      "attempts": 3,
+      "all_failed": true,
+      "resolved": true,
+      "visible_release": "1.2.0",
+      "fixture": "showcase-synthetic",
+      "failure": "AttributeError instead of the dashboard (pre-refresh)",
+      "app_heading_visible": false,
+      "window_a_aug_visible": false
+    },
+    "builder": {
+      "path": "tools/video/build_demo_video.py",
+      "sha256": "7e6f6b79f23ad059af45077a0ccdd331385d753386fefe232f509d992b145b99",
+      "revision_note": "Working-tree builder after 03fd380 (hosted capture, collapsed comparison sidebar, split Finance/Mapper and blind/reveal scenes, topology date sync, tooltip suppression, sanitized storyboard provenance); to be committed with this delivery."
+    }
+  },
+  "scenes": [
+    {
+      "name": "comparison",
+      "duration_s": 13.0,
+      "trim_skip_s": 10.873,
+      "trim_start_s": 6.24,
+      "anchor": "scroll_top",
+      "recording": "comparison_hosted_v2.webm",
+      "recording_sha256": "57960d9a0cd72a2badc3a32f4ccd0facd79e24b7dbdf32591900b21e1ab4c41b",
+      "actions": [
+        {
+          "t": 2.314,
+          "x": 102,
+          "y": 1016,
+          "label": "button:Guided: next step"
+        },
+        {
+          "t": 2.769,
+          "label": "wait:Guided step 1/5"
+        },
+        {
+          "t": 3.199,
+          "label": "wait:Window A \u00b7 2008-08-29"
+        },
+        {
+          "t": 3.463,
+          "label": "wait:Window B \u00b7 2008-10-10"
+        },
+        {
+          "t": 3.724,
+          "label": "wait:+37 (+56.1 pp)"
+        },
+        {
+          "t": 5.432,
+          "label": "collapse_sidebar"
+        },
+        {
+          "t": 6.44,
+          "label": "scroll_top"
+        }
+      ]
+    },
+    {
+      "name": "finance",
+      "duration_s": 3.5,
+      "trim_skip_s": 11.327,
+      "trim_start_s": 7.132,
+      "anchor": "scroll_top",
+      "recording": "page@d72f8395309a5b405676833475291a08.webm",
+      "recording_sha256": "d5dd571c752c1a367843625fdab8b51e99f0726d1527d3490f2b56e061d5311d",
+      "actions": [
+        {
+          "t": 2.878,
+          "label": "open:Inspectors and advanced controls"
+        },
+        {
+          "t": 4.703,
+          "click": true,
+          "label": "select:Industry member=money"
+        },
+        {
+          "t": 4.716,
+          "label": "wait:Selected portfolio: Finance \u00b7 11 qualifying pair(s)"
+        },
+        {
+          "t": 5.907,
+          "label": "close:Inspectors and advanced controls"
+        },
+        {
+          "t": 6.315,
+          "label": "scroll_sidebar_top"
+        },
+        {
+          "t": 7.332,
+          "label": "scroll_top"
+        }
+      ]
+    },
+    {
+      "name": "mapper",
+      "duration_s": 4.5,
+      "trim_skip_s": 19.357,
+      "trim_start_s": 14.659,
+      "anchor": "wait:Highlighted edge node-01--node-02",
+      "recording": "page@3c002bf04b99424661f885e9195a191f.webm",
+      "recording_sha256": "1262dc2193cff874a67d2fd387881863cbe27afc00394b296d8a98b3369539e6",
+      "actions": [
+        {
+          "t": 1.951,
+          "label": "open:Inspectors and advanced controls"
+        },
+        {
+          "t": 4.849,
+          "click": true,
+          "label": "select:Industry member=money"
+        },
+        {
+          "t": 4.867,
+          "label": "wait:Selected portfolio: Finance \u00b7 11 qualifying pair(s)"
+        },
+        {
+          "t": 6.054,
+          "label": "close:Inspectors and advanced controls"
+        },
+        {
+          "t": 6.459,
+          "label": "scroll_sidebar_top"
+        },
+        {
+          "t": 7.465,
+          "label": "scroll_top"
+        },
+        {
+          "t": 9.032,
+          "label": "radio:Mapper groups"
+        },
+        {
+          "t": 11.659,
+          "label": "wait:Selected Mapper group node-01"
+        },
+        {
+          "t": 14.168,
+          "label": "edge:node-01 -- node-02: Consumer durables, Energy, Chemicals, Wholesale & retail"
+        },
+        {
+          "t": 14.859,
+          "label": "wait:Highlighted edge node-01--node-02"
+        }
+      ]
+    },
+    {
+      "name": "topology",
+      "duration_s": 12.0,
+      "trim_skip_s": 18.072,
+      "trim_start_s": 13.712,
+      "anchor": "scroll:Score explanation",
+      "recording": "page@99fe65f14477793181740acf81d41fc7.webm",
+      "recording_sha256": "e56dc1129210ed43e14517803cc3f2421f0ce0045be813c763878a8b5ae01457",
+      "actions": [
+        {
+          "t": 2.153,
+          "x": 144,
+          "y": 762,
+          "label": "button:Guided alert example"
+        },
+        {
+          "t": 2.71,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 4.246,
+          "x": 87,
+          "y": 588,
+          "label": "button:Next session"
+        },
+        {
+          "t": 5.0,
+          "label": "wait:Selected session: 2025-03-11"
+        },
+        {
+          "t": 5.732,
+          "x": 100,
+          "y": 541,
+          "label": "button:Previous session"
+        },
+        {
+          "t": 6.279,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 7.215,
+          "x": 144,
+          "y": 762,
+          "label": "button:Guided alert example"
+        },
+        {
+          "t": 7.624,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 13.712,
+          "label": "scroll:Score explanation"
+        }
+      ]
+    },
+    {
+      "name": "blind",
+      "duration_s": 1.5,
+      "trim_skip_s": 11.554,
+      "trim_start_s": 5.283,
+      "anchor": "viewport:Alert state: Alert recorded",
+      "recording": "page@610e311a7af64a1b2f6cbba46490b6f4.webm",
+      "recording_sha256": "1207e47b55768f7e3143080a7c789020c506c6bb9223247598ae8d4a364408ff",
+      "actions": [
+        {
+          "t": 1.099,
+          "x": 144,
+          "y": 762,
+          "label": "button:Guided alert example"
+        },
+        {
+          "t": 1.668,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 3.312,
+          "click": true,
+          "label": "select:Screen=Replay"
+        },
+        {
+          "t": 3.319,
+          "label": "wait:Alert state: Alert recorded"
+        },
+        {
+          "t": 4.577,
+          "label": "scroll_top"
+        },
+        {
+          "t": 5.483,
+          "label": "viewport:Alert state: Alert recorded"
+        }
+      ]
+    },
+    {
+      "name": "reveal",
+      "duration_s": 8.5,
+      "trim_skip_s": 14.68,
+      "trim_start_s": 10.111,
+      "anchor": "wait:Observed: the index stayed above",
+      "recording": "page@43a0034f1dfc45cff275d97698da3812.webm",
+      "recording_sha256": "033348f9c8f55adcb2f3a1747a677cb87ff7cf3d23fa9395611ef91ce6a88664",
+      "actions": [
+        {
+          "t": 1.144,
+          "x": 144,
+          "y": 762,
+          "label": "button:Guided alert example"
+        },
+        {
+          "t": 1.57,
+          "label": "wait:Selected session: 2025-03-10"
+        },
+        {
+          "t": 5.023,
+          "click": true,
+          "label": "select:Screen=Replay"
+        },
+        {
+          "t": 5.033,
+          "label": "wait:Alert state: Alert recorded"
+        },
+        {
+          "t": 6.296,
+          "label": "scroll_top"
+        },
+        {
+          "t": 7.204,
+          "label": "viewport:Alert state: Alert recorded"
+        },
+        {
+          "t": 8.029,
+          "x": 115,
+          "y": 857,
+          "label": "button:Reveal next 20 sessions"
+        },
+        {
+          "t": 10.311,
+          "label": "wait:Observed: the index stayed above"
+        },
+        {
+          "t": 13.385,
+          "label": "scroll_contains:Observed: the index stayed above"
+        }
+      ]
+    }
+  ],
+  "narration": [
+    {
+      "name": "opening",
+      "start": 0.0,
+      "text": "TopoMarket maps market structure and tests whether topology can warn of sharp declines.",
+      "rate": 10,
+      "duration": 4.483,
+      "window": 5.85
+    },
+    {
+      "name": "pair-a",
+      "start": 6.0,
+      "text": "Window A, 29 August 2008: 29 of 66 qualifying pairs.",
+      "rate": 10,
+      "duration": 4.522,
+      "window": 4.7
+    },
+    {
+      "name": "pair-b",
+      "start": 10.65,
+      "text": "Window B, 10 October 2008: 66 of 66; 37 added, none removed.",
+      "rate": 10,
+      "duration": 5.684,
+      "window": 5.9
+    },
+    {
+      "name": "retrospective",
+      "start": 16.55,
+      "text": "Retrospective synthetic example.",
+      "rate": 0,
+      "duration": 2.078,
+      "window": 2.2
+    },
+    {
+      "name": "finance",
+      "start": 19.0,
+      "text": "Finance has eleven qualifying pairings.",
+      "rate": 5,
+      "duration": 2.368,
+      "window": 2.7
+    },
+    {
+      "name": "mapper",
+      "start": 21.7,
+      "text": "Mapper places Finance with Manufacturing and Chemicals; Consumer durables is shared across groups.",
+      "rate": 10,
+      "duration": 4.805,
+      "window": 4.9
+    },
+    {
+      "name": "alert",
+      "start": 27.0,
+      "text": "10 March 2025: a recorded alert at percentile 100, versus a frozen threshold of 100.",
+      "rate": 15,
+      "duration": 5.587,
+      "window": 5.8
+    },
+    {
+      "name": "takens",
+      "start": 32.6,
+      "text": "The 56-point Takens embedding and the highlighted H1 interval show the shape of recent S&P 500 returns.",
+      "rate": 10,
+      "duration": 5.612,
+      "window": 6.2
+    },
+    {
+      "name": "blind",
+      "start": 39.0,
+      "text": "Blind replay.",
+      "rate": 0,
+      "duration": 1.066,
+      "window": 1.4
+    },
+    {
+      "name": "reveal",
+      "start": 40.3,
+      "text": "Reveal: the index stayed above the 10% boundary; maximum decline, 2.02%.",
+      "rate": 20,
+      "duration": 4.744,
+      "window": 4.9
+    },
+    {
+      "name": "late-alert",
+      "start": 45.25,
+      "text": "Recorded late alert, included in the evaluation, zero early-warning credit.",
+      "rate": 25,
+      "duration": 3.634,
+      "window": 3.7
+    },
+    {
+      "name": "evidence",
+      "start": 49.0,
+      "text": "Three episodes: TDA 0 of 3; VIX 1 of 3. Average precision is low.",
+      "rate": 20,
+      "duration": 5.037,
+      "window": 5.45
+    },
+    {
+      "name": "end",
+      "start": 55.0,
+      "text": "Explore the code and the live demo on GitHub.",
+      "rate": 0,
+      "duration": 2.678,
+      "window": 4.7
+    }
+  ],
+  "cue_checks": {
+    "00:16": {
+      "index": 3,
+      "start": 10.65,
+      "end": 16.4,
+      "text": "Window B, 10 October 2008: 66 of 66; 37 added, none removed.",
+      "scene": "Two-window comparison"
+    },
+    "00:30": {
+      "index": 7,
+      "start": 27.05,
+      "end": 32.5,
+      "text": "10 March 2025: a recorded alert at percentile 100, versus a frozen threshold of 100.",
+      "scene": "Alert explanation"
+    },
+    "00:46": {
+      "index": 11,
+      "start": 45.25,
+      "end": 48.85,
+      "text": "Recorded late alert, included in the evaluation, zero early-warning credit.",
+      "scene": "Reveal"
+    },
+    "00:52": {
+      "index": 12,
+      "start": 49.05,
+      "end": 53.95,
+      "text": "Three episodes: TDA 0 of 3; VIX 1 of 3. Average precision is low.",
+      "scene": "Results"
+    }
+  },
+  "blackdetect": {
+    "black_intervals": 0,
+    "black_starts": []
+  },
+  "contact_sheet": "contact.png",
+  "storyboard": "storyboard.json",
+  "segments": {
+    "base": "/tmp/tm-build-v13/segments/base.mp4",
+    "parts": [
+      "/tmp/tm-build-v13/segments/opening.mp4",
+      "/tmp/tm-build-v13/segments/comparison.mp4",
+      "/tmp/tm-build-v13/segments/finance.mp4",
+      "/tmp/tm-build-v13/segments/mapper.mp4",
+      "/tmp/tm-build-v13/segments/topology.mp4",
+      "/tmp/tm-build-v13/segments/blind.mp4",
+      "/tmp/tm-build-v13/segments/reveal.mp4",
+      "/tmp/tm-build-v13/segments/evidence.mp4",
+      "/tmp/tm-build-v13/segments/end.mp4"
+    ]
+  },
+  "verified_claims": {
+    "guided_comparison": {
+      "window_a": "2008-08-29",
+      "window_a_pairs": "29/66",
+      "window_a_mean_r": 0.791036,
+      "window_b": "2008-10-10",
+      "window_b_pairs": "66/66",
+      "window_b_mean_r": 0.910608,
+      "added": 37,
+      "removed": 0,
+      "delta_pp": 56.1,
+      "label": "Retrospective synthetic example",
+      "onset": "2008-09-16",
+      "order": "chronological: A (earlier) -> B (later)",
+      "reversed_shot": false
+    },
+    "mapper": {
+      "finance_pairings": 11,
+      "node_01": 7,
+      "node_02": 6,
+      "shared_portfolio": "Consumer durables",
+      "shared_edge": "node-01--node-02",
+      "edge_shared": [
+        "Consumer durables",
+        "Energy",
+        "Chemicals",
+        "Wholesale & retail"
+      ]
+    },
+    "late_alert": {
+      "date": "2025-03-10",
+      "episode_onset": "2025-03-06",
+      "classification": "recorded late alert, included in the evaluation",
+      "early_warning_credit": 0,
+      "percentile": 100.0,
+      "frozen_threshold": 100.0,
+      "takens_points": 56,
+      "takens_dimension": 3,
+      "takens_lag": 2,
+      "h1_longest_lifetime": 0.921,
+      "blind_state_neutral": true
+    },
+    "replay_outcome": {
+      "date": "2025-03-10",
+      "blind_before_reveal": true,
+      "origin_close": 305.998293,
+      "boundary_10pct": 275.3984637,
+      "lowest_close": 299.830407,
+      "lowest_date": "2025-03-14",
+      "first_breach": null,
+      "max_decline_pct": 2.02,
+      "horizon_sessions": 20,
+      "target_reached": false,
+      "outcome_label": "Observed: the index stayed above the 10% boundary for the full horizon"
+    },
+    "validation": {
+      "wording": "Experimental market anomaly",
+      "tda_recall": "0/3",
+      "tda_average_precision": 0.0154,
+      "vix_recall": "1/3",
+      "vix_average_precision": 0.1187,
+      "episodes": 3,
+      "eligible_sessions": 3306,
+      "event_prevalence": 0.013309
+    },
+    "end_card": {
+      "url": "github.com/SergeyGer/TopoMarket",
+      "held_seconds": 5.0
+    },
+    "fixture": {
+      "id": "showcase-synthetic",
+      "synthetic": true,
+      "seed": 4242,
+      "rows": 5673,
+      "range": "2005-01-03..2026-09-30"
+    }
+  },
+  "owner_actions": [
+    "Owner sign-off on the final v1.3 cut.",
+    "Commit the working-tree tools/video/build_demo_video.py (sha256 dc68c38386b8a501ced7f921c2c1205c4ab1afe880d792a94d89c8dc381b6831) so the checked-in builder matches the delivered film.",
+    "Attach the final media (MP4, captioned MP4, SRT, narration.wav, production_source.zip) to the v1.3.0 release.",
+    "Deploy/push 03fd380 to the public Streamlit app if the release must show the 1.3.0 version identity; the recorded public app showed 1.2.0 from 0baf9c2, while the UI fixes were present."
+  ],
+  "scene_issues_fixed": [
+    "Hosted capture from the public deployment after the owner refresh; fresh signed-out sessions showed the corrected guided comparison.",
+    "Guided comparison captured in chronological order: Window A 2008-08-29 29/66 first, Window B 2008-10-10 66/66 second, +37 added, 0 removed; no reversed shot.",
+    "Comparison sidebar collapsed in capture so the stale Streamlit slider label cannot contradict the 2008 dates shown in the header and cards.",
+    "Topology sidebar date sync: forced Next/Previous and repeated preset click so the slider reads 2025-03-10 throughout the Takens/H1 shot.",
+    "Mapper edge timing: Finance (3.5 s) and Mapper (4.5 s) are separate scenes; node-01--node-02 edge and Consumer durables detail hold through the sentence.",
+    "Replay reveal: blind (1.5 s) and reveal (8.5 s) are separate scenes, avoiding the Streamlit rerun fade and holding the 10% boundary and 2.02% cards.",
+    "Streamlit hover tooltips hidden in capture.",
+    "SRT cue 00:16 corrected to Window B 2008-10-10 66/66, 37 added, none removed.",
+    "Captions lowered (MarginV=8) so the 00:52 cue clears the evidence footer; end-card URL remains clear and no caption is present at 00:59.5."
+  ],
+  "contact_sheet_review": "4x3 contact sheet at 5 s intervals reviewed: opening card, hosted chronological comparison, Finance, Mapper edge, topology plots (both visible, date 2025-03-10), blind Replay, reveal cards/10% boundary, evidence figures and end card. No black or blank frames; blackdetect found 0 intervals. Captioned frames at 00:16/00:30/00:46/00:52 and 00:56/00:59.5 reviewed for text and URL clearance."
+}
